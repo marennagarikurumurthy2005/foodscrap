@@ -1,0 +1,153 @@
+{
+  "id": 2,
+  "url": "https://www.spendwithpennies.com/easy-homemade-lasagna",
+  "title": "Easy Homemade Lasagna",
+  "cuisine": "Italian",
+  "prep_time": "30 min",
+  "cook_time": "60 min",
+  "total_time": "105 min",
+  "servings": null,
+  "difficulty": "hard",
+  "ingredients": [
+    {
+      "quantity": "12",
+      "unit": "",
+      "item": "lasagna noodles (uncooked)"
+    },
+    {
+      "quantity": "2 1/2",
+      "unit": "cup",
+      "item": "shredded mozzarella cheese"
+    },
+    {
+      "quantity": "1/4",
+      "unit": "cup",
+      "item": "shredded Parmesan cheese"
+    },
+    {
+      "quantity": "1/2",
+      "unit": "lb",
+      "item": "lean ground beef"
+    },
+    {
+      "quantity": "1/2",
+      "unit": "lb",
+      "item": "Italian sausage"
+    },
+    {
+      "quantity": "1",
+      "unit": "",
+      "item": "yellow onion (diced)"
+    },
+    {
+      "quantity": "2",
+      "unit": "clove",
+      "item": "garlic (minced)"
+    },
+    {
+      "quantity": "36",
+      "unit": "oz",
+      "item": "pasta sauce (*see note)"
+    },
+    {
+      "quantity": "2",
+      "unit": "tbsp",
+      "item": "tomato paste"
+    },
+    {
+      "quantity": "1",
+      "unit": "tsp",
+      "item": "Italian seasoning"
+    },
+    {
+      "quantity": "1/2",
+      "unit": "tsp",
+      "item": "salt (more to taste)"
+    },
+    {
+      "quantity": "2",
+      "unit": "cup",
+      "item": "ricotta cheese (or cottage cheese)"
+    },
+    {
+      "quantity": "1/4",
+      "unit": "cup",
+      "item": "chopped fresh parsley"
+    },
+    {
+      "quantity": "1",
+      "unit": "",
+      "item": "large egg (beaten)"
+    },
+    {
+      "quantity": "1 1/2",
+      "unit": "cup",
+      "item": "shredded mozzarella cheese"
+    },
+    {
+      "quantity": "1/4",
+      "unit": "cup",
+      "item": "shredded Parmesan cheese"
+    },
+    {
+      "quantity": "1/4",
+      "unit": "tsp",
+      "item": "salt"
+    }
+  ],
+  "instructions": [
+    "Preheat the oven to 350\u00b0F. Bring a large pot of salted water to a boil. Add the lasagna noodles and cook until al dente (firm) according to package directions. Drain, rinse under cold water, and set aside.",
+    "Meanwhile, in a large skillet or Dutch oven, brown the beef, sausage, onion, and garlic over medium-high heat until no pink remains. Drain any fat.",
+    "Stir in the pasta sauce, tomato paste, Italian seasoning, \u00bd teaspoon of salt, and \u00bc teaspoon of black pepper. Simmer uncovered over medium heat for 5 minutes or until slightly thickened. Taste and season with additional salt if desired.",
+    "In a separate medium bowl, combine 1 \u00bd cups mozzarella cheese, \u00bc cup parmesan cheese, ricotta, parsley, egg, and \u00bc teaspoon salt.",
+    "Spread 1 cup of the meat sauce in a 9x13 pan or casserole dish. Top it with 3 lasagna noodles. Layer with 1 cup of the ricotta cheese mixture and 1 cup of meat sauce. Repeat twice more. Finish with 3 noodles topped with remaining sauce.",
+    "Cover with foil and bake for 45 minutes.",
+    "Remove the foil and sprinkle the top of the lasagna with 2 \u00bd cups mozzarella cheese and \u00bc cup Parmesan cheese. Bake uncovered for an additional 15 minutes or until browned and bubbly. Broil for 2-3 minutes if desired.",
+    "Rest for at least 15 minutes before cutting."
+  ],
+  "nutrition_estimate": {
+    "calories": 377,
+    "protein": "29 g",
+    "carbs": "28 g",
+    "fat": "16 g"
+  },
+  "substitutions": [
+    "Use a plant-based cheese or a sharper cheese in a smaller amount to change the richness.",
+    "Use chickpea or lentil pasta for a protein boost.",
+    "Replace beef with mushrooms or lentils for a vegetarian spin."
+  ],
+  "shopping_list": {
+    "dairy": [
+      "shredded mozzarella cheese",
+      "shredded Parmesan cheese",
+      "ricotta cheese (or cottage cheese)",
+      "large egg (beaten)"
+    ],
+    "other": [
+      "lasagna noodles (uncooked)",
+      "Italian seasoning"
+    ],
+    "pantry": [
+      "pasta sauce (*see note)",
+      "tomato paste",
+      "salt (more to taste)",
+      "salt"
+    ],
+    "produce": [
+      "yellow onion (diced)",
+      "garlic (minced)",
+      "chopped fresh parsley"
+    ],
+    "protein": [
+      "lean ground beef",
+      "Italian sausage"
+    ]
+  },
+  "related_recipes": [
+    "Caesar Salad",
+    "Garlic Green Beans",
+    "Bruschetta"
+  ],
+  "created_at": "2026-04-16T13:54:40.464658+00:00",
+  "updated_at": "2026-04-16T13:54:40.464682+00:00"
+}

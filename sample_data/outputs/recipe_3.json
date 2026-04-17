@@ -1,0 +1,122 @@
+{
+  "id": 3,
+  "url": "https://minimalistbaker.com/easy-vegan-fried-rice",
+  "title": "Easy Vegan Fried Rice",
+  "cuisine": "Asian-Inspired, Gluten-Free, Vegan",
+  "prep_time": "15 min",
+  "cook_time": "60 min",
+  "total_time": "75 min",
+  "servings": null,
+  "difficulty": "hard",
+  "ingredients": [
+    {
+      "quantity": "1",
+      "unit": "cup",
+      "item": "extra-firm tofu* ((8 ounces yields ~1 cup))"
+    },
+    {
+      "quantity": "1",
+      "unit": "cup",
+      "item": "long- or short-grain brown rice* ((rinsed thoroughly in a fine mesh strainer))"
+    },
+    {
+      "quantity": "4",
+      "unit": "clove",
+      "item": "garlic ((minced))"
+    },
+    {
+      "quantity": "1",
+      "unit": "cup",
+      "item": "chopped green onion"
+    },
+    {
+      "quantity": "1/2",
+      "unit": "cup",
+      "item": "peas"
+    },
+    {
+      "quantity": "1/2",
+      "unit": "cup",
+      "item": "carrots ((finely diced))"
+    },
+    {
+      "quantity": "3",
+      "unit": "tbsp",
+      "item": "tamari or soy sauce ((plus more for veggies + to taste))"
+    },
+    {
+      "quantity": "1",
+      "unit": "tbsp",
+      "item": "peanut butter"
+    },
+    {
+      "quantity": "2-3",
+      "unit": "tbsp",
+      "item": "organic brown sugar, muscovado sugar, or maple syrup"
+    },
+    {
+      "quantity": "1",
+      "unit": "clove",
+      "item": "garlic ((minced))"
+    },
+    {
+      "quantity": "1-2",
+      "unit": "tsp",
+      "item": "chili garlic sauce ((more or less depending on preferred spice))"
+    },
+    {
+      "quantity": "1",
+      "unit": "tsp",
+      "item": "toasted sesame oil ((optional // or sub peanut or avocado oil))"
+    }
+  ],
+  "instructions": [
+    "Preheat oven to 400 degrees F (204 C) and line a baking sheet with parchment paper (or lightly grease with non-stick spray).",
+    "In the meantime wrap tofu in a clean, absorbent towel and set something heavy on top (such as a cast iron skillet) to press out the liquid.",
+    "Once the oven is preheated, dice tofu into 1/4-inch cubes and arrange on baking sheet. Bake for 26-30 minutes. You\u2019re looking for golden brown edges and a texture that\u2019s firm to the touch. The longer it bakes, the firmer and crispier it will become, so if you\u2019re looking for softer tofu remove from the oven around the 26-28 minute mark. I prefer crispy tofu, so I bake mine the full 30 minutes. Set aside.",
+    "While the tofu bakes prepare your rice by bringing 12 cups of water to a boil in a large pot. Once boiling, add rinsed rice and stir. Boil on high uncovered for 30 minutes, then strain for 10 seconds and return to pot removed from the heat. Cover with a lid and let steam for 10 minutes*.",
+    "While rice and tofu are cooking, prepare sauce by adding all ingredients to a medium-size mixing bowl and whisking to combine. Taste and adjust flavor as needed, adding more tamari or soy sauce for saltiness, peanut butter for creaminess, brown sugar for sweetness, or chili garlic sauce for heat.",
+    "Once the tofu is done baking, add directly to the sauce and marinate for 5 minutes, stirring occasionally.",
+    "Heat a large metal or cast iron skillet over medium heat. Once hot, use a slotted spoon to scoop the tofu into the pan leaving most of the sauce behind. Cook for 3-4 minutes, stirring occasionally, until deep golden brown on all sides (see photo). Lower heat if browning too quickly. Remove from pan and set aside.",
+    "To the still hot pan add garlic, green onion, peas and carrots. Saut\u00e9 for 3-4 minutes, stirring occasionally, and season with 1 Tbsp (15 ml) tamari or soy sauce (amount as original recipe is written // adjust if altering batch size).",
+    "Add cooked rice, tofu, and remaining sauce and stir. Cook over medium-high heat for 3-4 minutes, stirring frequently.",
+    "Serve immediately with extra chili garlic sauce or sriracha for heat (optional). Crushed salted, roasted peanuts or cashews make a lovely additional garnish. Leftovers keep well in the refrigerator for 3-4 days, though best when fresh. Reheat in a skillet over medium heat or in the microwave."
+  ],
+  "nutrition_estimate": {
+    "calories": 321,
+    "protein": "13.5 g",
+    "carbs": "48.7 g",
+    "fat": "8.2 g"
+  },
+  "substitutions": [
+    "Reduce the sugar slightly or use maple syrup for a warmer sweetness.",
+    "Season with fresh herbs or citrus at the end if you want a brighter finish.",
+    "Use a whole-grain base where possible to make the dish more filling."
+  ],
+  "shopping_list": {
+    "pantry": [
+      "long- or short-grain brown rice* ((rinsed thoroughly in a fine mesh strainer))",
+      "tamari or soy sauce ((plus more for veggies + to taste))",
+      "peanut butter",
+      "organic brown sugar, muscovado sugar, or maple syrup",
+      "toasted sesame oil ((optional // or sub peanut or avocado oil))"
+    ],
+    "produce": [
+      "garlic ((minced))",
+      "chopped green onion",
+      "peas",
+      "carrots ((finely diced))",
+      "chili garlic sauce ((more or less depending on preferred spice))"
+    ],
+    "protein": [
+      "extra-firm tofu* ((8 ounces yields ~1 cup))"
+    ]
+  },
+  "related_recipes": [
+    "Cucumber Salad",
+    "Vegetable Dumplings",
+    "Miso Soup"
+  ],
+  "created_at": "2026-04-16T13:54:41.834201+00:00",
+  "updated_at": "2026-04-16T13:54:41.834226+00:00"
+}

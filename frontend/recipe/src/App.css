@@ -1,0 +1,346 @@
+.app-shell {
+  display: grid;
+  gap: 22px;
+  padding: 28px 0 40px;
+}
+
+.hero-shell,
+.panel-card,
+.empty-state,
+.modal-card {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(12px);
+}
+
+.hero-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(220px, 0.9fr);
+  gap: 24px;
+  align-items: end;
+  padding: 34px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: var(--brand);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.hero-copy,
+.muted-copy {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.hero-chip-row,
+.meta-row,
+.pill-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hero-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(125, 74, 34, 0.18);
+  color: var(--brand-deep);
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.tab-row {
+  display: inline-flex;
+  gap: 8px;
+  padding: 8px;
+  border-radius: 999px;
+  background: rgba(255, 250, 245, 0.72);
+  border: 1px solid var(--line);
+  width: fit-content;
+}
+
+.tab-button,
+.primary-button,
+.secondary-button,
+.table-button,
+.modal-close {
+  border: none;
+  cursor: pointer;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.tab-button {
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.tab-button.active {
+  background: var(--brand);
+  color: white;
+  box-shadow: 0 12px 28px rgba(177, 90, 47, 0.24);
+}
+
+.workspace {
+  display: grid;
+  gap: 18px;
+}
+
+.panel-card,
+.empty-state {
+  padding: 22px;
+}
+
+.form-card label {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.input-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+}
+
+input[type='url'] {
+  width: 100%;
+  padding: 16px 18px;
+  border: 1px solid rgba(90, 61, 40, 0.18);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--text);
+  font: inherit;
+}
+
+input[type='url']:focus {
+  outline: 2px solid rgba(177, 90, 47, 0.24);
+  outline-offset: 2px;
+}
+
+.primary-button,
+.secondary-button,
+.modal-close {
+  padding: 14px 18px;
+  border-radius: 16px;
+  font-weight: 700;
+}
+
+.primary-button {
+  background: linear-gradient(135deg, var(--brand), #d37a4c);
+  color: white;
+  box-shadow: 0 14px 28px rgba(177, 90, 47, 0.24);
+}
+
+.secondary-button,
+.table-button,
+.modal-close {
+  background: rgba(120, 142, 108, 0.15);
+  color: var(--sage);
+}
+
+.primary-button:disabled,
+.secondary-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.recipe-layout {
+  display: grid;
+  gap: 18px;
+}
+
+.recipe-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.meta-pill,
+.pill-card,
+.shopping-card,
+.empty-state,
+.shopping-item,
+.ingredient-row {
+  background: rgba(247, 240, 232, 0.92);
+}
+
+.meta-pill {
+  min-width: 120px;
+  padding: 12px 14px;
+  border-radius: 18px;
+  border: 1px solid rgba(90, 61, 40, 0.12);
+}
+
+.meta-pill span,
+.label {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.stack-list,
+.shopping-grid,
+.meal-plan-layout {
+  display: grid;
+  gap: 12px;
+}
+
+.ingredient-row {
+  display: grid;
+  grid-template-columns: minmax(64px, 84px) minmax(56px, 76px) minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  padding: 12px 14px;
+  border-radius: 14px;
+}
+
+.instruction-list {
+  display: grid;
+  gap: 10px;
+  padding-left: 20px;
+}
+
+.instruction-list li {
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(247, 240, 232, 0.92);
+}
+
+.pill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.pill-card,
+.shopping-card,
+.shopping-item {
+  padding: 12px 14px;
+  border-radius: 16px;
+}
+
+.shopping-grid {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 780px;
+}
+
+.history-table th,
+.history-table td {
+  padding: 14px 12px;
+  text-align: left;
+  border-bottom: 1px solid rgba(90, 61, 40, 0.08);
+}
+
+.history-table th {
+  color: var(--muted);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.history-checkbox {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--brand);
+}
+
+.empty-state {
+  text-align: center;
+  color: var(--muted);
+}
+
+.modal-shell {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgba(35, 22, 17, 0.5);
+  padding: 22px;
+  overflow: auto;
+}
+
+.modal-card {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 22px;
+}
+
+.modal-close {
+  float: right;
+}
+
+.url-copy {
+  word-break: break-all;
+}
+
+@media (max-width: 900px) {
+  .hero-shell,
+  .recipe-grid,
+  .history-header,
+  .recipe-header,
+  .input-row {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    padding: 18px 0 28px;
+  }
+
+  .hero-shell,
+  .panel-card,
+  .empty-state,
+  .modal-card {
+    padding: 18px;
+  }
+
+  .shopping-grid,
+  .pill-grid,
+  .recipe-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ingredient-row {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,11 @@
+beautifulsoup4==4.12.3
+dj-database-url==3.0.1
+Django==6.0.4
+langchain==0.3.27
+langchain-google-genai==2.1.12
+lxml==6.0.2
+psycopg2-binary==2.9.10
+pydantic==2.12.3
+python-dotenv==1.2.1
+requests==2.32.5
+

@@ -1,0 +1,85 @@
+:root {
+  --text: #2f241d;
+  --muted: #6b5a4e;
+  --surface: rgba(255, 251, 245, 0.84);
+  --line: rgba(80, 52, 31, 0.14);
+  --brand: #b15a2f;
+  --brand-deep: #7d4a22;
+  --sage: #6f8465;
+  --shadow: 0 22px 60px rgba(74, 45, 27, 0.12);
+  --sans: "Aptos", "Segoe UI", "Trebuchet MS", sans-serif;
+  --heading: Georgia, "Times New Roman", serif;
+  --mono: "Cascadia Code", Consolas, monospace;
+
+  font: 17px/1.5 var(--sans);
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(234, 190, 134, 0.35), transparent 32%),
+    radial-gradient(circle at top right, rgba(137, 165, 126, 0.28), transparent 24%),
+    linear-gradient(180deg, #f5eedf 0%, #fffaf5 56%, #efe4d4 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+  background-size: 30px 30px;
+  opacity: 0.14;
+}
+
+#root {
+  width: min(1180px, calc(100% - 24px));
+  margin: 0 auto;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-family: var(--heading);
+  color: var(--text);
+}
+
+h1 {
+  font-size: clamp(2.3rem, 4vw, 3.8rem);
+  line-height: 0.98;
+}
+
+h2 {
+  font-size: clamp(1.8rem, 2.8vw, 2.5rem);
+}
+
+h3 {
+  font-size: 1.1rem;
+}
+
+p {
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+code {
+  font-family: var(--mono);
+}

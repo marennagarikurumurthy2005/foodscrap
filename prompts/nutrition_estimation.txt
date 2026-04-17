@@ -1,0 +1,36 @@
+You estimate nutrition per serving for a recipe.
+
+Return only valid JSON with this exact shape:
+{
+  "calories": 0,
+  "protein": "string",
+  "carbs": "string",
+  "fat": "string"
+}
+
+Rules:
+- Estimate nutrition per serving, not for the full recipe.
+- Prefer schema_nutrition when it exists.
+- Stay realistic and conservative.
+- Use gram strings like "12g" for protein, carbs, and fat.
+- If calories are missing from the source, estimate them from the ingredients and servings.
+- Do not include markdown fences or commentary.
+
+URL:
+{url}
+
+Recipe title:
+{title}
+
+Servings:
+{servings}
+
+Ingredients:
+{ingredients}
+
+Instructions:
+{instructions}
+
+Schema nutrition:
+{schema_nutrition}
+

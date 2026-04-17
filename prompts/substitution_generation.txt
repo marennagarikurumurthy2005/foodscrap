@@ -1,0 +1,37 @@
+You generate grounded recipe enhancements.
+
+Return only valid JSON with this exact shape:
+{
+  "substitutions": ["string", "string", "string"],
+  "shopping_list": {
+    "category_name": ["item", "item"]
+  },
+  "related_recipes": ["string", "string", "string"]
+}
+
+Rules:
+- Use only the provided recipe context.
+- Generate exactly 3 substitutions that match the ingredients and the recipe style.
+- Group the shopping list by sensible grocery categories like dairy, produce, pantry, bakery, protein, spices, or other.
+- Shopping list entries should be ingredient names only, without quantities.
+- Suggest 3 related recipes or pairings that make sense with the dish.
+- Do not include markdown fences or commentary.
+
+URL:
+{url}
+
+Recipe title:
+{title}
+
+Cuisine:
+{cuisine}
+
+Ingredients:
+{ingredients}
+
+Instructions:
+{instructions}
+
+Description:
+{description}
+

@@ -1,0 +1,153 @@
+{
+  "id": 1,
+  "url": "https://www.recipetineats.com/spaghetti-bolognese",
+  "title": "Spaghetti Bolognese",
+  "cuisine": "Italian, Western",
+  "prep_time": "10 min",
+  "cook_time": "30 min",
+  "total_time": "40 min",
+  "servings": null,
+  "difficulty": "hard",
+  "ingredients": [
+    {
+      "quantity": "1 1/2",
+      "unit": "tbsp",
+      "item": "olive oil"
+    },
+    {
+      "quantity": "2",
+      "unit": "clove",
+      "item": "garlic (, minced)"
+    },
+    {
+      "quantity": "1",
+      "unit": "",
+      "item": "onion (, finely chopped (brown, yellow or white))"
+    },
+    {
+      "quantity": "1",
+      "unit": "lb",
+      "item": "500g beef mince (ground beef) (OR half pork, half beef (Note 1))"
+    },
+    {
+      "quantity": "1/2",
+      "unit": "cup",
+      "item": "(125 ml) dry red wine ((sub water or beef broth/stock))"
+    },
+    {
+      "quantity": "2",
+      "unit": "",
+      "item": "beef bouillon cubes (, crumbled OR granulated beef bouillon (Note 2))"
+    },
+    {
+      "quantity": "800",
+      "unit": "g",
+      "item": "28 oz can crushed tomato ((or tomato passata))"
+    },
+    {
+      "quantity": "2",
+      "unit": "tbsp",
+      "item": "tomato paste"
+    },
+    {
+      "quantity": "2",
+      "unit": "tsp",
+      "item": "white sugar (, if needed (Note 3))"
+    },
+    {
+      "quantity": "2",
+      "unit": "tsp",
+      "item": "Worcestershire sauce"
+    },
+    {
+      "quantity": "2",
+      "unit": "",
+      "item": "dried bay leaves"
+    },
+    {
+      "quantity": "2",
+      "unit": "sprig",
+      "item": "fresh thyme ((or 1/2 tsp dried thyme or oregano))"
+    },
+    {
+      "quantity": "3/4",
+      "unit": "tsp",
+      "item": "cooking salt (kosher salt)"
+    },
+    {
+      "quantity": "1/2",
+      "unit": "tsp",
+      "item": "black pepper"
+    },
+    {
+      "quantity": "400",
+      "unit": "g",
+      "item": "13 oz spaghetti (, dried)"
+    },
+    {
+      "quantity": "",
+      "unit": "",
+      "item": "parmesan cheese (and finely chopped parsley (optional))"
+    }
+  ],
+  "instructions": [
+    "Saut\u00e9 - Heat oil in a large pot or deep skillet over medium high heat. Add onion and garlic, cook for 3 minutes or until light golden and softened.",
+    "Cook beef - Turn heat up to high and add beef. Cook, breaking it up as your go, until browned.",
+    "Reduce wine - Add red wine. Bring to simmer and cook for 1 minute, scraping the bottom of the pot, until the alcohol smell is gone.",
+    "Simmer - Add the remaining ingredients. Stir, bring to a simmer then turn down to medium so it bubbles gently. Cook for 20 - 30 minutes (no lid), adding water if the sauce gets too thick for your taste. Stir occasionally.",
+    "Slow simmer option: really takes this to another level, if you have the time! Add 3/4 cup of water, cover with lid and simmer on very low for 2 - 2.5 hours, stirring every 30 minutes or so. (Note 5) Uncover, simmer 20 minutes to thicken sauce. (Note 6 for slow cooker)",
+    "Taste and add more salt it desired. Serve over spaghetti - though if you have the time, I recommend tossing the sauce and pasta per steps below.",
+    "Bring a large pot of salted water to boil. Add pasta and cook per packet directions MINUS 1 minute.",
+    "Scoop out a mug of pasta cooking water and set aside, then drain the pasta.",
+    "Add pasta into the bolognese sauce with about 1/2 cup (125 ml) of reserved pasta water over medium heat. Toss gently for 1 1/2 - 2 minutes, or until the spaghetti turns red and the sauce thickens.",
+    "Divide between bowls. Garnish with parmesan and parsley if desired."
+  ],
+  "nutrition_estimate": {
+    "calories": 510,
+    "protein": "40.9 g",
+    "carbs": "53.2 g",
+    "fat": "12.6 g"
+  },
+  "substitutions": [
+    "Use a plant-based cheese or a sharper cheese in a smaller amount to change the richness.",
+    "Reduce the sugar slightly or use maple syrup for a warmer sweetness.",
+    "Replace beef with mushrooms or lentils for a vegetarian spin."
+  ],
+  "shopping_list": {
+    "dairy": [
+      "parmesan cheese (and finely chopped parsley (optional))"
+    ],
+    "other": [
+      "Worcestershire sauce",
+      "dried bay leaves",
+      "13 oz spaghetti (, dried)"
+    ],
+    "pantry": [
+      "olive oil",
+      "(125 ml) dry red wine ((sub water or beef broth/stock))",
+      "tomato paste",
+      "white sugar (, if needed (Note 3))",
+      "cooking salt (kosher salt)"
+    ],
+    "produce": [
+      "garlic (, minced)",
+      "onion (, finely chopped (brown, yellow or white))",
+      "28 oz can crushed tomato ((or tomato passata))"
+    ],
+    "protein": [
+      "500g beef mince (ground beef) (OR half pork, half beef (Note 1))",
+      "beef bouillon cubes (, crumbled OR granulated beef bouillon (Note 2))"
+    ],
+    "spices": [
+      "fresh thyme ((or 1/2 tsp dried thyme or oregano))",
+      "black pepper"
+    ]
+  },
+  "related_recipes": [
+    "Caesar Salad",
+    "Garlic Green Beans",
+    "Bruschetta"
+  ],
+  "created_at": "2026-04-16T13:54:39.245568+00:00",
+  "updated_at": "2026-04-16T13:54:39.245604+00:00"
+}
