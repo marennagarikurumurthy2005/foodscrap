@@ -1,6 +1,8 @@
 import json
 
+from django.conf import settings
 from django.http import JsonResponse
+from django.shortcuts import render
 from django.shortcuts import get_object_or_404
 from django.views.decorators.csrf import csrf_exempt
 from django.views.decorators.http import require_GET, require_http_methods
@@ -22,6 +24,36 @@ def parse_json_body(request):
         return json.loads(request.body.decode("utf-8"))
     except json.JSONDecodeError as exc:
         raise RecipeProcessingError("Request body must be valid JSON.") from exc
+
+
+@require_GET
+def health(request):
+    frontend_ready = settings.FRONTEND_DIST_DIR.exists()
+    return JsonResponse(
+        {
+            "status": "ok",
+            "frontend_ready": frontend_ready,
+            "debug": bool(settings.DEBUG),
+        }
+    )
+
+
+@require_GET
+def frontend_app(request):
+    index_path = settings.FRONTEND_DIST_DIR / "index.html"
+    if index_path.exists():
+        return render(request, "index.html")
+    return JsonResponse(
+        {
+            "service": "deepklarity",
+            "status": "frontend_not_built",
+            "message": "Build the React frontend to serve the app from Django in production.",
+            "links": {
+                "health": "/api/health/",
+                "history": "/api/recipes/history/",
+            },
+        }
+    )
 
 
 @csrf_exempt
@@ -74,4 +106,3 @@ def meal_plan(request):
         return JsonResponse(plan, status=200)
     except (RecipeProcessingError, ValueError) as exc:
         return JsonResponse({"detail": str(exc)}, status=400)
-

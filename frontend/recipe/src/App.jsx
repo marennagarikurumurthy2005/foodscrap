@@ -252,11 +252,15 @@ function App() {
   }
 
   function toggleRecipeSelection(recipeId) {
-    setSelectedIds((current) =>
-      current.includes(recipeId)
-        ? current.filter((id) => id !== recipeId)
-        : [...current, recipeId],
-    )
+    setSelectedIds((current) => {
+      if (current.includes(recipeId)) {
+        return current.filter((id) => id !== recipeId)
+      }
+      if (current.length >= 5) {
+        return current
+      }
+      return [...current, recipeId]
+    })
   }
 
   async function handleMealPlan() {
@@ -287,11 +291,6 @@ function App() {
             Turn raw recipe URLs into structured data, save the results, and merge ingredients across meals in one clean workspace.
           </p>
         </div>
-        {/* <div className="hero-chip-row">
-          <span className="hero-chip">Django API</span>
-          <span className="hero-chip">LangChain</span>
-          <span className="hero-chip">React UI</span>
-        </div> */}
       </header>
 
       <nav className="tab-row" aria-label="Workspace tabs">
@@ -373,6 +372,7 @@ function App() {
                           <input
                             checked={selectedIds.includes(recipe.id)}
                             className="history-checkbox"
+                            disabled={!selectedIds.includes(recipe.id) && selectedIds.length >= 5}
                             onChange={() => toggleRecipeSelection(recipe.id)}
                             type="checkbox"
                           />
@@ -402,7 +402,7 @@ function App() {
             <section className="meal-plan-layout">
               <div className="panel-card">
                 <h3>Selected Recipes</h3>
-                <PillList items={mealPlan.recipes.map((recipe) => `${recipe.title} • ${recipe.cuisine || 'Cuisine not set'}`)} />
+                <PillList items={mealPlan.recipes.map((recipe) => `${recipe.title} - ${recipe.cuisine || 'Cuisine not set'}`)} />
               </div>
               <div className="panel-card">
                 <h3>Combined Shopping List</h3>

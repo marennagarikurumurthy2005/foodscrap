@@ -60,6 +60,12 @@ class FakeResponse:
 
 
 class RecipeApiTests(TestCase):
+    def test_health_endpoint_reports_service_status(self):
+        response = self.client.get("/api/health/")
+
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.json()["status"], "ok")
+
     @patch("recipes.services.requests.get")
     def test_extract_recipe_endpoint_saves_recipe(self, mock_get):
         mock_get.return_value = FakeResponse(
